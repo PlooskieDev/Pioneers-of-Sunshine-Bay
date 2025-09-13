@@ -1,0 +1,3 @@
+- The owner of the market on the square
+- Trader
+- Will not do anything illegal (if it can be traced back to him ;) )

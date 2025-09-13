@@ -1,0 +1,3 @@
+- She has a weird bag with something inside (alive)
+	- It's a pseudo-dragon, I've only read about those, so it's fascinating to see one (I think)
+- She hasn't drank any alcohol yet

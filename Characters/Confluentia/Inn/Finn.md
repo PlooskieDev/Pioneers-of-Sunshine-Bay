@@ -1,0 +1,3 @@
+- "Storyteller"
+- Gnome behind the bar
+- He's telling stories, mostly rumors but he could be a valuable info gathering person

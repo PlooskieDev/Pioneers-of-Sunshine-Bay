@@ -1,0 +1,7 @@
+- He has a dog
+- Hes looking weird
+- He has crossbow
+- Hes on the end of the parade
+- Questor
+	- Thats a manhunter
+	- He is supposed to bring people in ... DEAD OR ALIVE style

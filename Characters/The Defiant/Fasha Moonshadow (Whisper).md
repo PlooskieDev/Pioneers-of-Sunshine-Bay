@@ -1,0 +1,3 @@
+- Tabaxi - black
+- She's a financier
+	- She manages the gold

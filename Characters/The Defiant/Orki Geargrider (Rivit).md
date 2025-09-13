@@ -1,0 +1,3 @@
+- Goblin
+- The technician and inventor
+- They have a close relationship with [[Fasha Moonshadow (Whisper)]]

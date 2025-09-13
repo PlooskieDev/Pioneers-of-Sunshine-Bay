@@ -1,0 +1,3 @@
+- Exhibited mysterious behavior
+	- Seems there are two of them not sure tho *scratches his chin*
+- She is afraid of the dark

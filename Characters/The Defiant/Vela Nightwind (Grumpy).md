@@ -1,0 +1,5 @@
+- The elf
+- Has glasses
+- Likely the first mate and navigator of [[Skar'tok]]
+- She's a spell caster
+- This surname (Nightwind) is telling me something but I didn't pass the DC

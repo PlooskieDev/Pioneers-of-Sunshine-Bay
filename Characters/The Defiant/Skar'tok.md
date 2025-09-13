@@ -1,0 +1,3 @@
+- The captain
+- He has a bigass saber
+- According to legend he was an official trader for the imperium before he became a smuggler

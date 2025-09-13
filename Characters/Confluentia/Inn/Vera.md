@@ -1,0 +1,5 @@
+- The owner of the tavern
+- Shes tall for a human
+- She has long black-purple dress
+	- She dressed like a noble
+- She has a piercing look

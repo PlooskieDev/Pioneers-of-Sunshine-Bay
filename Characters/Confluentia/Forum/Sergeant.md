@@ -1,0 +1,3 @@
+- He was leading the party that was supposed to lead us out of the ship to the forum
+- Didn't catch his name
+- He's serving [[Prietor Lucius Servius Argentaira]]

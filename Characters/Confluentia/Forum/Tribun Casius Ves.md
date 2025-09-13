@@ -1,0 +1,6 @@
+- He has blue eyes
+- He's looking noble-like 
+- He's hot (at least [[Shine-Shade]] thinks so)
+- **Cas**, is how he likes to be called
+- He's looking to be a chill dude
+- He's serving [[Prietor Lucius Servius Argentaira]]

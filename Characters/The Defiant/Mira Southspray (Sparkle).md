@@ -1,0 +1,3 @@
+- She a genassi
+- She continuously tired
+- She's like 12

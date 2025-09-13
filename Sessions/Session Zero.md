@@ -1,0 +1,10 @@
+- We boarded [[The defiant]]
+- We introduced ourselves to the captain [[Skar'tok]] and he introduced his crew
+- We've set sail towards [[Sunshine Bay]]
+	- The journey should take about 3-5 business days
+- We've been told that everyone should do their job aboard [[The defiant]], to better increase our changes of a successful voyage
+	- Our current jobs, if we're currently on our shift, are listed on a magical paper near the helm
+- I've met my fellow sleep mates [[Shine-Shade]], [[Sawar]] and [[Naeris]]
+- We've split into two pairs, in these pairs we should have our shifts
+	- I'm with [[Sawar]]
+- 

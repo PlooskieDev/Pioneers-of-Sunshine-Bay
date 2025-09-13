@@ -1,0 +1,6 @@
+- He can assemble armies because he's big game
+	- Sent by the imperium to keep order
+- He is supposed to protect the cities of [[Zoranthus]]
+	- He is a leader of a big army for this purpose
+- He's a legend, must be, I've read about him
+- Supposedly he's got big dick energy but that's only how I'm imagining him, we'll see once we meet him

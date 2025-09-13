@@ -1,0 +1,7 @@
+- The admiral of the Victoria is the older one
+	- Army admiral
+- The younger one was also a admiral
+	- He was responsible for scouting the new continent
+	- He was sunk during an expedition
+	- He may be alive
+- The older Navark was arrested because it is believed that he helped in the sunking

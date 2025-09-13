@@ -1,0 +1,3 @@
+- He's 15
+- He's serving [[Prietor Lucius Servius Argentaira]]
+- He procured more and mainly better provisions for our journey

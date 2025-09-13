@@ -1,0 +1,3 @@
+- The captain from Regina Victoria
+- He was probably sent to the [[Zoranthus]] since the judges and the jury could be bribed more easily here
+	- Somebody wants him behind bars or worse ... :O

@@ -1,0 +1,4 @@
+- Half-elf guard
+- I think he has a drinking problem, but he's fighting it well
+- He was tasked with leading us to our camp supplies
+- He's a small game, but a chill dude

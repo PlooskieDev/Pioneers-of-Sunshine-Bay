@@ -1,0 +1,6 @@
+- The dwarf
+- He repairs stuff
+- He has a swollen right hand
+	- No longer
+- Hes always shirt-less
+- Hes tatooed head to toe

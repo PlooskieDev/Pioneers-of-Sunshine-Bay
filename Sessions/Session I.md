@@ -1,0 +1,67 @@
+- The crew took everyone –> no set price -> they probably ain't doing it for výdělek
+- [[Mira Southspray (Sparkle)]] je z Rimgadru, [[Torak (Knuckels)]] - severska mytologie
+- We have a group of people in the kitchen.
+	- They all have the same robes and a strand of hair leading into a ponytail
+- There's also a group of historian looking people
+- There's a miners group on the ship
+	- Human leader - Garrick
+	- The geology woman - Scarlet
+	- Goblin - Mok
+		- Powder expert
+	- Two twins - Tool a Darrack
+		- They do be buff
+- There's a circus group on the ship
+	- There's a sub-par musician, which I need to challenge to a rap battle (nvm he's actually good)
+		- Tiefling woman (Valeria, or smt) - leader, acrobat
+		- Tabaxi - fire performer
+		- Weird dude (white mask) - actor
+			- Doesn't speak
+		- Musician dude - harmonica
+- There's a group of nobly clothed librarians 
+	- [[Sawar]] took a look at one of their scrolls
+- I got punched over a book by [[Sawar]] (she would lose in a dance battle lol)
+	- -4hp = 5hp
+- There is a group called Tide
+	- This group is supposed to sabotage non-imperial ships
+## The party
+
+- We took part in a big ass party hosted by the crew
+- There was an epic performance by the crew
+	- [[Torak (Knuckels)]] and [[Vela Nightwind (Grumpy)]] were singing like crazy *(slay)*
+	- Standing ovation
+- We were supposed to think of games that would be played
+	- I thought of "Spin a bottle"
+	- I convinced the captain to give some rum
+		- We went down to the storage room and he pulled out an unopened crate, in which there were many bottles of rum
+		- When he opened it the magic sigil that was on it disappeared
+- We returned and played the games we thought of before
+	- When playing the bottle there were these people at the table
+		- Valeria
+		- Vix
+		- [[Shine-Shade]]
+		- [[Skar'tok]]
+		- The two dwarf brothers *(miners)*
+		- Quit (the trader, but this is not his name, it was different)
+		- There we 3 children *(they were denied participation)*
+	- [[Sawar]] had a pretty dumb game, so nobody came, just [[Naeris]]
+		- And even she did not participate
+	- [[Shine-Shade]] thought of an interesting game about saying 3 short stories
+		- One had to be a truthful one 
+		- And the other two had to be made up
+		- The rest of the players then had to guess the one that actually happened
+- I've left the bottle group to see the trinket shop *(in this moment, very drunk)*, in which I've exchanged my deck of playing cards for a brush (the hair was getting out of control)
+	- [[Sawar]] torn a part of her battle dress and exchanged it for a rock *(she says it is really pretty)*
+	- [[Naeris]] tried to steal something and it didn't work *(lol)*
+- Then we played the game of [[Shine-Shade]], with:
+	- [[Naeris]]
+	- [[Sawar]]
+	- Valeria
+	- Vix
+	- Quit
+- We were then interrupted by a loud commotion outside
+	- Lots of people have already left the party room
+	- Out of the crew, only [[Torak (Knuckels)]] remained
+- We've located the source of the commotion to be in the captains cabin
+	- Upon further investigation, we've seen [[Vela Nightwind (Grumpy)]] shouting at the rest of the crew, including the [[Skar'tok]]
+	- She was disturbed about the maps of the crew - they were all covered in ink, rendering them unreadable
+- And that ended our session

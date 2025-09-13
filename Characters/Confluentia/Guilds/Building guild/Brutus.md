@@ -1,0 +1,2 @@
+- He planned the buildings in the town
+- He's from the building guild
